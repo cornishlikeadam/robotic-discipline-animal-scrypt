@@ -10,12 +10,12 @@
 
 ## Live Deployed Applications (Vercel)
 
-* **[1. Portfolio Front Page (Section 19)](https://robotic-discipline-animal-scrypt.vercel.app/)** — `https://robotic-discipline-animal-scrypt.vercel.app/`
-* **[2. Interactive Creature Workspace & 20% Royalty Simulator (Build 1)](https://robotic-discipline-animal-scrypt.vercel.app/workspace)** — `https://robotic-discipline-animal-scrypt.vercel.app/workspace`
-* **[3. Self-Hosted Investor Data Room — Stage 1 & Stage 2 NDA Gate (Build 2)](https://robotic-discipline-animal-scrypt.vercel.app/dataroom)** — `https://robotic-discipline-animal-scrypt.vercel.app/dataroom`
-* **[4. Open-Source VC & Startup Tools Directory — 15 Seeded Repos (Build 3)](https://robotic-discipline-animal-scrypt.vercel.app/directory)** — `https://robotic-discipline-animal-scrypt.vercel.app/directory`
-* **[5. Stage-1 Zine Terminal View (`WAVE-08`)](https://robotic-discipline-animal-scrypt.vercel.app/zine)** — `https://robotic-discipline-animal-scrypt.vercel.app/zine`
-* **[6. Interactive `/seed/` Operating Repository Viewer (`00`–`29`)](https://robotic-discipline-animal-scrypt.vercel.app/seed)** — `https://robotic-discipline-animal-scrypt.vercel.app/seed`
+* **[1. Portfolio Front Page (Section 19)](https://robotic-discipline-old-animal-scrypt.vercel.app/)** — `https://robotic-discipline-old-animal-scrypt.vercel.app/`
+* **[2. Interactive Creature Workspace & 20% Royalty Simulator (Build 1)](https://robotic-discipline-old-animal-scrypt.vercel.app/workspace)** — `https://robotic-discipline-old-animal-scrypt.vercel.app/workspace`
+* **[3. Self-Hosted Investor Data Room — Stage 1 & Stage 2 NDA Gate (Build 2)](https://robotic-discipline-old-animal-scrypt.vercel.app/dataroom)** — `https://robotic-discipline-old-animal-scrypt.vercel.app/dataroom`
+* **[4. Open-Source VC & Startup Tools Directory — 15 Seeded Repos (Build 3)](https://robotic-discipline-old-animal-scrypt.vercel.app/directory)** — `https://robotic-discipline-old-animal-scrypt.vercel.app/directory`
+* **[5. Stage-1 Zine Terminal View (`WAVE-08`)](https://robotic-discipline-old-animal-scrypt.vercel.app/zine)** — `https://robotic-discipline-old-animal-scrypt.vercel.app/zine`
+* **[6. Interactive `/seed/` Operating Repository Viewer (`00`–`29`)](https://robotic-discipline-old-animal-scrypt.vercel.app/seed)** — `https://robotic-discipline-old-animal-scrypt.vercel.app/seed`
 
 ---
 

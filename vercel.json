@@ -5,5 +5,18 @@
       "source": "/(.*)",
       "destination": "/api/index.py"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "robotic-discipline-animal-scrypt.vercel.app"
+        }
+      ],
+      "destination": "https://lamp-bunny-mini.vercel.app/#robot",
+      "permanent": false
+    }
   ]
 }
